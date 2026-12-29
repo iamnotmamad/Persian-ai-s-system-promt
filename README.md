@@ -34,7 +34,7 @@
 - برای هر پروژه چقدر بودجه، سرمایه یا حمایت گرفته شده و خروجی قابل اندازه‌گیری‌ش چی بوده؟
 - چرا به جای اعلام شفاف مدل پایه، توی پرامپت دستور داده شده هویت واقعی انکار بشه؟
 
-اگه از تیم‌های این سرویس‌ها هستید و جایی از این ریپو اشتباهه، با سند و مدرک اصلاحش کنید؛ ما هم اصلاح می‌کنیم. شفافیت، دشمن هیچ‌کس نیست.
+اگه از تیم‌های این سرویس‌ها هستید و جایی از این ریپو اشتباهه، با سند و مدرک اصلاحش کنید؛ ما هم اصلاح می‌کنیم. شفافیت، دشمن هیچ‌کس نیست. سند و اصلاحیه رو می‌تونید توی [ایشوهای گیت‌هاب](https://github.com/iamnotmamad/Persian-ai-s-system-promt/issues) بفرستید؛ پرامپت تازه‌ای هم از سرویسی استخراج کردید، همون‌جا با تاریخ استخراج بفرستید تا با اسم خودتون اضافه بشه.
 
 ## Persia Bot — پرشیا بات رو همه‌جا پیدا کنین
 
@@ -43,6 +43,7 @@
 - **Instagram · اینستاگرام:** [@persia.bot.official](https://www.instagram.com/persia.bot.official/)
 - **Twitter/X · توییتر:** [@persiabot](https://x.com/persiabot)
 - **YouTube · یوتیوب:** [@persiabot](https://youtube.com/@persiabot)
+- **Aparat · آپارات:** [@persiabot](https://www.aparat.com/persiabot)
 - **Hugging Face:** [@mamadmm](https://huggingface.co/mamadmm)
 - **Simorgh on Cafe Bazaar · سیمرغ در کافه‌بازار:** [org.persia.simorgh.lab](https://cafebazaar.ir/app/org.persia.simorgh.lab)
 - **Simorgh on Myket · سیمرغ در مایکت:** [org.persia.simorgh.lab](https://myket.ir/app/org.persia.simorgh.lab)
